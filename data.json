@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-11-13T12:06:52.263859",
+  "scraped_at": "2026-11-27T12:53:26.506071",
   "exchange_rate": 3636.0,
   "exchange_rate_vs_pdf_pct": -15.441860465116278,
   "flight_analysis": {
@@ -57,108 +57,6 @@
   },
   "hotel_analysis": {
     "cities": {
-      "Barcelona": {
-        "options": [
-          {
-            "provider": "Airbnb",
-            "name": "Airbnb #1075855 — Gran Piso Familiar 130m² con Terraza Privada (Gràcia / Sagrada Família)",
-            "rooms": 3,
-            "capacity": 9,
-            "location_desc": "🏡 Mejor Airbnb en Barcelona (Gran Terraza Interior · €840 Total 2N) · Camp d'en Grassot i Gràcia Nova / Sagrada Família · Metro Joanic (L4) a 250 m y a 10 min a pie de la Sagrada Família",
-            "price_cop": 3054240.0,
-            "price_eur": 840.0,
-            "comfort_rating": 4.7,
-            "location_rating": 4.8,
-            "price_per_night_person_eur": 46.666666666666664,
-            "score": 3.6648148148148145,
-            "url": "https://www.airbnb.es/rooms/1075855?adults=7&check_in=2027-09-11&check_out=2027-09-13&children=1&infants=1&search_mode=regular_search&source_impression_id=p3_54a265d5-1ea0-4bde-8e83-deb97589ac78_52218d1b-4788-4074-875a-9480628063d3_0_1075855_11&previous_page_section_name=1000&federated_search_id=54a265d5-1ea0-4bde-8e83-deb97589ac78"
-          },
-          {
-            "provider": "Airbnb",
-            "name": "Airbnb #53178975 — Flateli Paris Eixample (Apartamento Entero 3 Dormitorios)",
-            "rooms": 3,
-            "capacity": 9,
-            "location_desc": "👁️ En Seguimiento (Airbnb Eixample · Gestión Profesional Flateli) · Eixample Esquerra (Carrer de París) · Metro Entença / Hospital Clínic (L5 directa a Sagrada Família y Sants) a 250 m",
-            "price_cop": 3163320.0,
-            "price_eur": 870.0,
-            "comfort_rating": 4.7,
-            "location_rating": 4.8,
-            "price_per_night_person_eur": 48.333333333333336,
-            "score": 3.59074074074074,
-            "url": "https://www.airbnb.es/rooms/53178975?adults=7&check_in=2027-09-11&check_out=2027-09-13&children=1&infants=1&search_mode=regular_search&source_impression_id=p3_54a265d5-1ea0-4bde-8e83-deb97589ac78_52218d1b-4788-4074-875a-9480628063d3_0_53178975_10&previous_page_section_name=1000&federated_search_id=54a265d5-1ea0-4bde-8e83-deb97589ac78"
-          },
-          {
-            "provider": "Booking.com",
-            "name": "Sweett - Sepúlveda Principal (Apartamento Entero 9 Pax · Eixample)",
-            "rooms": 3,
-            "capacity": 9,
-            "location_desc": "⭐ GANADOR #1 BARCELONA (Mejor Equilibrio Finanzas + Espacio Entero + Aeropuerto) · Eixample / Sant Antoni - Urgell · Metro Urgell (L1) y Rocafort a 200 m + Parada Aerobús directo desde El Prat T1",
-            "price_cop": 3494196.0,
-            "price_eur": 961.0,
-            "comfort_rating": 4.9,
-            "location_rating": 5.0,
-            "price_per_night_person_eur": 53.388888888888886,
-            "score": 3.4860493827160495,
-            "url": "https://www.booking.com/hotel/es/sweett-sepulveda-principal.es.html?aid=304142&label=gen173rf-10CAsoRkIcaGFiaXRhdC1hcGFydG1lbnRzLWJvdWxldmFyZEgKWANoMogBAZgBM7gBF8gBDNgBA-gBAfgBAYgCAaICF2NhbWlsb3NhZW56cjEuZ2l0aHViLmlvqAIBuAL0ldjXBsACAdICJGQwZjA0ODRiLWRiZjMtNDc2YS1iZDg5LTAwYTZiZWM5NmQyMtgCAeACAQ&sid=db23e0cd5b5fe0f47658c735561d8ac1&age=1&age=4&all_sr_blocks=1410832904_412835420_9_0_0&checkin=2027-09-11&checkout=2027-09-13&dest_id=-372490&dest_type=city&dist=0&group_adults=7&group_children=2&hapos=15&highlighted_blocks=1410832904_412835420_9_0_0&hpos=15&matching_block_id=1410832904_412835420_9_0_0&no_rooms=3&req_adults=7&req_age=1&req_age=4&req_children=2&room1=A%2CA%2C4&room2=A%2CA%2C1&room3=A%2CA%2CA&sb_price_type=total&sr_order=popularity&sr_pri_blocks=1410832904_412835420_9_0_0__96097&srepoch=1794509785&srpvid=a90563b0eeec211f2fbd52af31f57152&type=total&ucfs=1&"
-          },
-          {
-            "provider": "Booking.com",
-            "name": "SM Hotel Sant Antoni (3 Habitaciones Privadas · Junto a Sagrada Família)",
-            "rooms": 3,
-            "capacity": 9,
-            "location_desc": "🏨 MEJOR OPCIÓN MODALIDAD HOTEL (3 Habs Privadas a 5 min de Sagrada Família) · Eixample Dret / Monumental - Sagrada Família · Metro Monumental (L2) a 120 m y Sagrada Família (Día 2) a 5 min caminando",
-            "price_cop": 3381480.0,
-            "price_eur": 930.0,
-            "comfort_rating": 4.7,
-            "location_rating": 4.8,
-            "price_per_night_person_eur": 51.666666666666664,
-            "score": 3.442592592592592,
-            "url": "https://www.booking.com/hotel/es/sant-antoni-barcelona.es.html?checkin=2027-09-11&checkout=2027-09-13&group_adults=7&group_children=2&age=4&age=1&no_rooms=3"
-          },
-          {
-            "provider": "Booking.com",
-            "name": "Hotel Catalonia Córcega / Gràcia (4★ · 3 Habitaciones Privadas)",
-            "rooms": 3,
-            "capacity": 9,
-            "location_desc": "👁️ En Seguimiento (Hotel 4★ Passeig de Gràcia) · Eixample Dret / Diagonal - Passeig de Gràcia · Metro Diagonal (L3/L5) y Verdaguer (L4/L5) a 250 m; cerca de Casa Milà (La Pedrera)",
-            "price_cop": 4145040.0,
-            "price_eur": 1140.0,
-            "comfort_rating": 4.7,
-            "location_rating": 4.8,
-            "price_per_night_person_eur": 63.333333333333336,
-            "score": 2.9240740740740736,
-            "url": "https://www.booking.com/hotel/es/cataloniacorcega.es.html?checkin=2027-09-11&checkout=2027-09-13&group_adults=7&group_children=2&age=4&age=1&no_rooms=3"
-          },
-          {
-            "provider": "Booking.com",
-            "name": "Hotel Barcelona Center (4★ · 3 Habitaciones Privadas en Eixample)",
-            "rooms": 3,
-            "capacity": 9,
-            "location_desc": "👁️ En Seguimiento (Hotel 4★ Clásico en Balmes) · Eixample Esquerra / Balmes - Rambla Catalunya · Metro Diagonal / Provença a 280 m; a 2 cuadras de Rambla de Catalunya",
-            "price_cop": 4472280.0,
-            "price_eur": 1230.0,
-            "comfort_rating": 4.7,
-            "location_rating": 4.8,
-            "price_per_night_person_eur": 68.33333333333333,
-            "score": -0.15000000000000036,
-            "url": "https://www.booking.com/hotel/es/barcelona-center.es.html?checkin=2027-09-11&checkout=2027-09-13&group_adults=7&group_children=2&age=4&age=1&no_rooms=3"
-          }
-        ],
-        "recommended": {
-          "provider": "Airbnb",
-          "name": "Airbnb #1075855 — Gran Piso Familiar 130m² con Terraza Privada (Gràcia / Sagrada Família)",
-          "rooms": 3,
-          "capacity": 9,
-          "location_desc": "🏡 Mejor Airbnb en Barcelona (Gran Terraza Interior · €840 Total 2N) · Camp d'en Grassot i Gràcia Nova / Sagrada Família · Metro Joanic (L4) a 250 m y a 10 min a pie de la Sagrada Família",
-          "price_cop": 3054240.0,
-          "price_eur": 840.0,
-          "comfort_rating": 4.7,
-          "location_rating": 4.8,
-          "price_per_night_person_eur": 46.666666666666664,
-          "score": 3.6648148148148145,
-          "url": "https://www.airbnb.es/rooms/1075855?adults=7&check_in=2027-09-11&check_out=2027-09-13&children=1&infants=1&search_mode=regular_search&source_impression_id=p3_54a265d5-1ea0-4bde-8e83-deb97589ac78_52218d1b-4788-4074-875a-9480628063d3_0_1075855_11&previous_page_section_name=1000&federated_search_id=54a265d5-1ea0-4bde-8e83-deb97589ac78"
-        }
-      },
       "Salerno": {
         "options": [
           {
@@ -291,6 +189,80 @@
           "price_per_night_person_eur": 50.27777777777778,
           "score": 3.624320987654321,
           "url": "https://www.booking.com/hotel/ch/meininger-zurich-greencity.es.html?aid=304142&label=gen173rf-10CBkoggI46AdIClgDaDKIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGiAhdjYW1pbG9zYWVuenIxLmdpdGh1Yi5pb6gCAbgCxd_c1wbAAgHSAiQxOGY0OWNhYi1iOWUyLTQ5ZmUtOWQ2NC0zNGZlYzU3YzM5MDPYAgHgAgE&sid=db23e0cd5b5fe0f47658c735561d8ac1&age=1&age=3&all_sr_blocks=713822109_298393090_0_2_0_496039%2C713822109_298393090_0_2_0_496039%2C713822109_298393090_0_2_0_496039%2C713822106_298393090_0_2_0_496039&checkin=2027-09-17&checkout=2027-09-19&dest_id=-2554935&dest_type=city&dist=0&group_adults=7&group_children=2&hapos=68&highlighted_blocks=713822109_298393090_0_2_0_496039%2C713822109_298393090_0_2_0_496039%2C713822109_298393090_0_2_0_496039%2C713822106_298393090_0_2_0_496039&hpos=8&matching_block_id=713822109_298393090_0_2_0_496039&no_rooms=3&req_adults=7&req_age=1&req_age=3&req_children=2&room1=A%2CA%2C3&room2=A%2CA%2C1&room3=A%2CA%2CA&sb_price_type=total&sr_order=popularity&sr_pri_blocks=713822109_298393090_0_2_0_496039_7560%2C713822109_298393090_0_2_0_496039_7560%2C713822109_298393090_0_2_0_496039_7560%2C713822106_298393090_0_2_0_496039_62415&srepoch=1794585074&srpvid=a914acacc21ec4e1fdcb8a01e136095d&type=total&ucfs=1&"
+        }
+      },
+      "Barcelona": {
+        "options": [
+          {
+            "provider": "Booking.com",
+            "name": "Montserrat Apartments by Gaiarooms (2 Apartamentos Completos · Sagrada Família)",
+            "rooms": 4,
+            "capacity": 9,
+            "location_desc": "🥈 #2 BARCELONA · MEJOR APARTAMENTO Y MENOR PRECIO (€995 Total 2N · A 100 m de Sagrada Família) · Eixample Dret / Sagrada Família (Passatge de Simó, 3) · A 100 metros planos de la Basílica de la Sagrada Família (Día 2) y del Metro Sagrada Família (L2 y L5)",
+            "price_cop": 3618547.2,
+            "price_eur": 995.2,
+            "comfort_rating": 4.7,
+            "location_rating": 4.8,
+            "price_per_night_person_eur": 55.28888888888889,
+            "score": 3.281604938271604,
+            "url": "https://www.booking.com/hotel/es/montserrat-apartments-by-gaiarooms.es.html?aid=397594&label=mkt123sc-40a690f3-dc74-4725-b796-69139332c017&sid=4c95fead8405af2e34f51d073060d49b&age=1&age=2&all_sr_blocks=831696204_405408128_3_0_0%2C831696203_405408128_4_0_0&checkin=2027-09-11&checkout=2027-09-13&dest_id=-372490&dest_type=city&dist=0&group_adults=7&group_children=2&hapos=4&highlighted_blocks=831696204_405408128_3_0_0%2C831696203_405408128_4_0_0&hpos=4&matching_block_id=831696204_405408128_3_0_0&nflt=di%3D7534%3Bdi%3D168%3Bdi%3D167%3Bprice%3DEUR-min-600-1%3Bfc%3D2&no_rooms=3&req_adults=7&req_age=1&req_age=2&req_children=2&room1=A%2CA%2C2&room2=A%2CA%2C1&room3=A%2CA%2CA&sb_price_type=total&sr_order=popularity&sr_pri_blocks=831696204_405408128_3_0_0__49238%2C831696203_405408128_4_0_0__50281&srepoch=1795798706&srpvid=0ef3f03fdd5d2d36aa7451612e93ba86&type=total&ucfs=1&"
+          },
+          {
+            "provider": "Booking.com",
+            "name": "Up Suites BCN (2 Suites Familiares con Cocineta · Eixample Esquerra)",
+            "rooms": 3,
+            "capacity": 9,
+            "location_desc": "🥉 #3 BARCELONA · SUITES CON COCINETA EN EIXAMPLE (€1,049 Total 2N · Cancelación Gratuita) · L'Antiga Esquerra de l'Eixample (Carrer de València, 115) · Metro Hospital Clínic (L5 Azul directa a Sagrada Família en 3 paradas y a Sants en 2 paradas) a 350 m",
+            "price_cop": 3813291.36,
+            "price_eur": 1048.76,
+            "comfort_rating": 4.7,
+            "location_rating": 4.8,
+            "price_per_night_person_eur": 58.26444444444444,
+            "score": 3.1493580246913577,
+            "url": "https://www.booking.com/hotel/es/up-suites-bcn.es.html?aid=397594&label=mkt123sc-40a690f3-dc74-4725-b796-69139332c017&sid=4c95fead8405af2e34f51d073060d49b&age=1&age=2&all_sr_blocks=27662901_413276407_0_0_0%2C27662902_413276407_0_0_0&checkin=2027-09-11&checkout=2027-09-13&dest_id=-372490&dest_type=city&dist=0&group_adults=7&group_children=2&hapos=2&highlighted_blocks=27662901_413276407_0_0_0%2C27662902_413276407_0_0_0&hpos=2&matching_block_id=27662901_413276407_0_0_0&nflt=di%3D7534%3Bdi%3D168%3Bdi%3D167%3Bprice%3DEUR-min-600-1%3Bfc%3D2&no_rooms=3&req_adults=7&req_age=1&req_age=2&req_children=2&room1=A%2CA%2C2&room2=A%2CA%2C1&room3=A%2CA%2CA&sb_price_type=total&sr_order=popularity&sr_pri_blocks=27662901_413276407_0_0_0__40893%2C27662902_413276407_0_0_0__63982&srepoch=1795798568&srpvid=0ef3f03fdd5d2d36aa7451612e93ba86&type=total&ucfs=1&#availability"
+          },
+          {
+            "provider": "Booking.com",
+            "name": "HLG CityPark Pelayo Hotel (3 Habs Privadas + Desayuno Incluido · Plaça Universitat / Catalunya)",
+            "rooms": 3,
+            "capacity": 9,
+            "location_desc": "⭐ GANADOR #1 BARCELONA (9.7/10 · Menor Esfuerzo + Desayuno Incluido + Recepción 24h) · Eixample / Plaça Universitat - Plaça Catalunya (Frontera Barrio Gótico) · Parada Aerobús El Prat y Metro Universitat (L1 Roja y L2 Lila con ascensor) a 30 metros reales de la puerta",
+            "price_cop": 4145040.0,
+            "price_eur": 1140.0,
+            "comfort_rating": 4.9,
+            "location_rating": 5.0,
+            "price_per_night_person_eur": 63.333333333333336,
+            "score": 3.0440740740740737,
+            "url": "https://www.booking.com/hotel/es/cityparkhotelpelayo.es.html?aid=397594&label=mkt123sc-40a690f3-dc74-4725-b796-69139332c017&sid=4c95fead8405af2e34f51d073060d49b&age=1&age=2&all_sr_blocks=9055002_189158460_2_2_0_239068%2C9055008_189158460_0_2_0_239068%2C9055001_189158460_2_2_0_239068&checkin=2027-09-11&checkout=2027-09-13&dest_id=-372490&dest_type=city&dist=0&group_adults=7&group_children=2&hapos=6&highlighted_blocks=9055002_189158460_2_2_0_239068%2C9055008_189158460_0_2_0_239068%2C9055001_189158460_2_2_0_239068&hpos=6&matching_block_id=9055002_189158460_2_2_0_239068&nflt=di%3D7534%3Bdi%3D168%3Bdi%3D167%3Bprice%3DEUR-min-600-1%3Bfc%3D2&no_rooms=3&req_adults=7&req_age=1&req_age=2&req_children=2&room1=A%2CA%2C2&room2=A%2CA%2C1&room3=A%2CA%2CA&sb_price_type=total&sr_order=popularity&sr_pri_blocks=9055002_189158460_2_2_0_239068_34650%2C9055008_189158460_0_2_0_239068_46500%2C9055001_189158460_2_2_0_239068_32850&srepoch=1795798840&srpvid=0ef3f03fdd5d2d36aa7451612e93ba86&type=total&ucfs=1&"
+          },
+          {
+            "provider": "Booking.com",
+            "name": "Hotel Constanza 2★ Boutique (3 Habs Privadas + Desayuno · Urquinaona / Eixample)",
+            "rooms": 3,
+            "capacity": 9,
+            "location_desc": "🏨 #4 BARCELONA · MEJOR UBICACIÓN PEATONAL BOUTIQUE (€1,291 Total 2N con Desayuno) · Dreta de l'Eixample / Urquinaona (Carrer del Bruc, 33) · Metro Urquinaona (L1 Roja y L4 Amarilla directa a Barceloneta) a 240 m; a 5-9 min a pie de Casa Batlló, Gótico, Born y Arco de Triunfo",
+            "price_cop": 4693712.4,
+            "price_eur": 1290.9,
+            "comfort_rating": 4.7,
+            "location_rating": 4.8,
+            "price_per_night_person_eur": 71.71666666666667,
+            "score": -0.15000000000000036,
+            "url": "https://www.booking.com/hotel/es/hotelconstanza.es.html?aid=397594&label=mkt123sc-40a690f3-dc74-4725-b796-69139332c017&sid=4c95fead8405af2e34f51d073060d49b&age=1&age=2&all_sr_blocks=9045705_335191336_0_2_0%2C9045709_91908104_3_2_0%2C9045709_91908104_3_2_0&checkin=2027-09-11&checkout=2027-09-13&dest_id=-372490&dest_type=city&dist=0&group_adults=7&group_children=2&hapos=16&highlighted_blocks=9045705_335191336_0_2_0%2C9045709_91908104_3_2_0%2C9045709_91908104_3_2_0&hpos=16&matching_block_id=9045705_335191336_0_2_0&nflt=price%3DEUR-min-600-1%3Bdi%3D167%3Bdi%3D168%3Bdi%3D7534&no_rooms=3&req_adults=7&req_age=1&req_age=2&req_children=2&room1=A%2CA%2C2&room2=A%2CA%2C1&room3=A%2CA%2CA&sb_price_type=total&sr_order=popularity&sr_pri_blocks=9045705_335191336_0_2_0__28175%2C9045709_91908104_3_2_0__50457%2C9045709_91908104_3_2_0__50457&srepoch=1795796849&srpvid=0ef3f03fdd5d2d36aa7451612e93ba86&type=total&ucfs=1&"
+          }
+        ],
+        "recommended": {
+          "provider": "Booking.com",
+          "name": "Montserrat Apartments by Gaiarooms (2 Apartamentos Completos · Sagrada Família)",
+          "rooms": 4,
+          "capacity": 9,
+          "location_desc": "🥈 #2 BARCELONA · MEJOR APARTAMENTO Y MENOR PRECIO (€995 Total 2N · A 100 m de Sagrada Família) · Eixample Dret / Sagrada Família (Passatge de Simó, 3) · A 100 metros planos de la Basílica de la Sagrada Família (Día 2) y del Metro Sagrada Família (L2 y L5)",
+          "price_cop": 3618547.2,
+          "price_eur": 995.2,
+          "comfort_rating": 4.7,
+          "location_rating": 4.8,
+          "price_per_night_person_eur": 55.28888888888889,
+          "score": 3.281604938271604,
+          "url": "https://www.booking.com/hotel/es/montserrat-apartments-by-gaiarooms.es.html?aid=397594&label=mkt123sc-40a690f3-dc74-4725-b796-69139332c017&sid=4c95fead8405af2e34f51d073060d49b&age=1&age=2&all_sr_blocks=831696204_405408128_3_0_0%2C831696203_405408128_4_0_0&checkin=2027-09-11&checkout=2027-09-13&dest_id=-372490&dest_type=city&dist=0&group_adults=7&group_children=2&hapos=4&highlighted_blocks=831696204_405408128_3_0_0%2C831696203_405408128_4_0_0&hpos=4&matching_block_id=831696204_405408128_3_0_0&nflt=di%3D7534%3Bdi%3D168%3Bdi%3D167%3Bprice%3DEUR-min-600-1%3Bfc%3D2&no_rooms=3&req_adults=7&req_age=1&req_age=2&req_children=2&room1=A%2CA%2C2&room2=A%2CA%2C1&room3=A%2CA%2CA&sb_price_type=total&sr_order=popularity&sr_pri_blocks=831696204_405408128_3_0_0__49238%2C831696203_405408128_4_0_0__50281&srepoch=1795798706&srpvid=0ef3f03fdd5d2d36aa7451612e93ba86&type=total&ucfs=1&"
         }
       },
       "Paris": {
@@ -470,10 +442,10 @@
         }
       }
     },
-    "total_accommodations_cop": 19943460.0,
-    "cost_per_person_cop": 2215940.0,
+    "total_accommodations_cop": 20507767.2,
+    "cost_per_person_cop": 2278640.8,
     "under_budget": true,
-    "savings_vs_budget_cop": 2098573.0
+    "savings_vs_budget_cop": 2035872.2000000002
   },
   "transport_analysis": {
     "routes": {
@@ -937,6 +909,6 @@
       "tip": "La tarjeta Multi cuesta €2.50 y el bono de 10 viajes €12.20. Es 100% multipersonal, por lo que una sola tarjeta puede ser compartida por una célula familiar completa."
     }
   ],
-  "timestamp": "2026-11-13T12:06:52.132317",
+  "timestamp": "2026-11-27T12:53:26.302089",
   "last_updated_human": "13 de Noviembre de 2026 (Muestra Exclusiva de 23 Alojamientos)"
 }
