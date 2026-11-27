@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-11-27T12:53:26.506071",
+  "scraped_at": "2026-11-27T12:58:44.892939",
   "exchange_rate": 3636.0,
   "exchange_rate_vs_pdf_pct": -15.441860465116278,
   "flight_analysis": {
@@ -223,7 +223,7 @@
           },
           {
             "provider": "Booking.com",
-            "name": "HLG CityPark Pelayo Hotel (3 Habs Privadas + Desayuno Incluido · Plaça Universitat / Catalunya)",
+            "name": "ITC Barcelona by SOHO Boutique (antes CityPark Pelayo · 3 Habs + Desayuno · Plaça Universitat)",
             "rooms": 3,
             "capacity": 9,
             "location_desc": "⭐ GANADOR #1 BARCELONA (9.7/10 · Menor Esfuerzo + Desayuno Incluido + Recepción 24h) · Eixample / Plaça Universitat - Plaça Catalunya (Frontera Barrio Gótico) · Parada Aerobús El Prat y Metro Universitat (L1 Roja y L2 Lila con ascensor) a 30 metros reales de la puerta",
@@ -909,6 +909,6 @@
       "tip": "La tarjeta Multi cuesta €2.50 y el bono de 10 viajes €12.20. Es 100% multipersonal, por lo que una sola tarjeta puede ser compartida por una célula familiar completa."
     }
   ],
-  "timestamp": "2026-11-27T12:53:26.302089",
+  "timestamp": "2026-11-27T12:58:44.661498",
   "last_updated_human": "13 de Noviembre de 2026 (Muestra Exclusiva de 23 Alojamientos)"
 }
